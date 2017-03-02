@@ -8,7 +8,7 @@ Welcome to the neo4j-java-driver wiki!
 
 [Driver API](http://neo4j.com/docs/api/java-driver/beta/) : The API doc of Neo4j Java driver v 1.1
 
-Driver manual: Coming soon. Rich examples about how to use the driver
+[Driver manual] (http://neo4j.com/docs/developer-manual/3.0/index.html#driver-manual-index): Rich examples about how to use the driver
 
 
 ## Driver 1.0
