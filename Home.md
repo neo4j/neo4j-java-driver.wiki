@@ -4,7 +4,7 @@ Welcome to the neo4j-java-driver wiki!
 [Recent releases](https://github.com/neo4j/neo4j-java-driver/releases)
 
 ## Driver 1.3
-[Changelog](): The changelog of this driver version
+[Changelog](https://github.com/neo4j/neo4j-java-driver/wiki/1.3-changelog): The changelog of this driver version
 
 ## Driver 1.2
 [Changelog](https://github.com/neo4j/neo4j-java-driver/wiki/1.2-changelog): The changelog of this driver version
