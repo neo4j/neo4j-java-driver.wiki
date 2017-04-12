@@ -9,6 +9,8 @@ Welcome to the neo4j-java-driver wiki!
 ## Driver 1.2
 [Changelog](https://github.com/neo4j/neo4j-java-driver/wiki/1.2-changelog): The changelog of this driver version
 
+[Driver API](https://neo4j.com/docs/api/java-driver/1.2/): The API doc of Neo4j Java driver v 1.2
+
 
 ## Driver 1.1
 [Changelog](https://github.com/neo4j/neo4j-java-driver/wiki/1.1-changelog): The changelog of this driver version
