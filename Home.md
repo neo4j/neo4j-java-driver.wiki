@@ -36,4 +36,4 @@ _Compatible with 3.2*, 3.1*, 3.0 servers_
 
 [Driver manual](http://neo4j.com/docs/developer-manual/3.0/index.html#driver-manual-index): Rich examples about how to use the driver
 
-_* Upgrading to newer driver version is recommended as newer driver provides more functions for new features added in this server._
+_* Upgrading to newer driver version is strongly recommended as newer driver provides more functions for new features added in this server._
