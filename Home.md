@@ -4,14 +4,14 @@ Welcome to the neo4j-java-driver wiki!
 [Recent releases](https://github.com/neo4j/neo4j-java-driver/releases)
 
 ## Driver 1.7
-_Compatible with 3.5, 3.4, 3.3, 3.2, 3.1 servers_
+_Compatible with 3.5, 3.4, 3.3 servers_
 
 [Changelog](https://github.com/neo4j/neo4j-java-driver/wiki/1.7-changelog)  
 [Driver API](https://neo4j.com/docs/api/java-driver/1.7-preview/)    
 [Driver manual](https://neo4j.com/docs/developer-manual/preview/drivers/)
 
 ## Driver 1.6
-_Compatible with 3.4, 3.3, 3.2, 3.1 servers_
+_Compatible with 3.4, 3.3, 3.2 servers_
 
 [Changelog](https://github.com/neo4j/neo4j-java-driver/wiki/1.6-changelog)  
 [Driver API](https://neo4j.com/docs/api/java-driver/1.6/)    
