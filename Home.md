@@ -14,8 +14,8 @@ Driver manual
 _Compatible with 3.5, 3.4, 3.3 servers_
 
 [Changelog](https://github.com/neo4j/neo4j-java-driver/wiki/1.7-changelog)  
-[Driver API](https://neo4j.com/docs/api/java-driver/1.7-preview/)    
-[Driver manual](https://neo4j.com/docs/developer-manual/preview/drivers/)
+[Driver API](https://neo4j.com/docs/api/java-driver/1.7/)    
+[Driver manual](https://neo4j.com/docs/driver-manual/1.7/)
 
 ## Driver 1.6
 _Compatible with 3.4, 3.3, 3.2 servers_
