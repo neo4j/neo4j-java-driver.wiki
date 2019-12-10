@@ -7,7 +7,7 @@ Welcome to the neo4j-java-driver wiki!
 _Compatible with 4.0, 3.5 servers_
 
 [Changelog](https://github.com/neo4j/neo4j-java-driver/wiki/4.0-changelog)    
-[Driver API]()https://neo4j.com/docs/api/java-driver/4.0/    
+[Driver API](https://neo4j.com/docs/api/java-driver/4.0/)    
 Driver manual    
 
 ## Driver 1.7
