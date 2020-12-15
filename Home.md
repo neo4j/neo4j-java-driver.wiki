@@ -8,7 +8,7 @@ _Compatible with 4.2, 4.1, 4.0, 3.5 servers_
 
 [Changelog](https://github.com/neo4j/neo4j-java-driver/wiki/4.2-changelog)    
 [Driver API](https://neo4j.com/docs/api/java-driver/4.2/)    
-[Driver manual](https://neo4j.com/docs/driver-manual/4.2/)   
+[Driver manual](https://neo4j.com/docs/java-manual/4.2/)   
 
 ## Driver 4.1
 _Compatible with 4.1, 4.0, 3.5 servers_
