@@ -3,6 +3,10 @@ Welcome to the neo4j-java-driver wiki!
 
 [Recent releases](https://github.com/neo4j/neo4j-java-driver/releases)
 
+## Driver 6.x
+
+[Changelog](https://github.com/neo4j/neo4j-java-driver/wiki/6.x-changelog)
+
 ## Driver 5.x
 _Compatible with 5.x, 4.4 servers_
 
